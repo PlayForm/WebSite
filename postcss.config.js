@@ -29,7 +29,7 @@ module.exports = {
 			removeDuplicatedValues: false,
 		}),
 		Plugin("autoprefixer"),
-		Plugin("cssnano")({ preset: "advanced" }),
+		Plugin("cssnano")({ preset: Plugin("cssnano/presets/advanced") }),
 		Plugin("postcss-reporter"),
 	],
 };

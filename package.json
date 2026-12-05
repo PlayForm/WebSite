@@ -22,7 +22,7 @@
 	},
 	"dependencies": {
 		"@astrojs/sitemap": "3.7.7",
-		"@astrojs/solid-js": "7.1.6",
+		"@astrojs/solid-js": "8.0.0",
 		"@playform/build": "0.3.6",
 		"@playform/compress": "0.2.6",
 		"@playform/favicon": "0.1.0",

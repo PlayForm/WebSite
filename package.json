@@ -22,7 +22,7 @@
 	},
 	"dependencies": {
 		"@astrojs/sitemap": "3.7.7",
-		"@astrojs/solid-js": "8.0.0",
+		"@astrojs/solid-js": "8.0.1",
 		"@playform/build": "0.3.6",
 		"@playform/compress": "0.2.6",
 		"@playform/favicon": "0.1.0",
@@ -38,7 +38,7 @@
 		"cssnano-preset-advanced": "10.0.0",
 		"dotenv": "18.0.10",
 		"firebase": "13.5.0",
-		"postcss": "8.5.34",
+		"postcss": "8.5.35",
 		"postcss-combine-duplicated-selectors": "11.0.0",
 		"postcss-combine-media-query": "2.1.0",
 		"postcss-import": "17.0.1",
@@ -53,7 +53,7 @@
 		"zod": "4.6.7"
 	},
 	"devDependencies": {
-		"@astrojs/ts-plugin": "1.11.0"
+		"@astrojs/ts-plugin": "1.11.1"
 	},
 	"publishConfig": {
 		"access": "restricted",
